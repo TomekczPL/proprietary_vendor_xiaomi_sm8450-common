@@ -20,6 +20,8 @@
 # limitations under the License.
 
 getuid: 1
+madvise: 1
+process_madvise: 1
 writev: 1
 sendto: 1
 mmap: arg2 in ~PROT_EXEC || arg2 in ~PROT_WRITE
